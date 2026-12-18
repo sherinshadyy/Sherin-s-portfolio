@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sherin's Portfolio — Sherin Shady, Web Developer</title>
+  <meta name="claude:search" content="A pink scrapbook-diary portfolio for a web developer, shown as a 3D book you open and flip page by page. Pages hold polaroid photos, magazine-cutout headings, handwritten notes, project case files, a skills toolbox, a playful quiz and contact links.">
+  <meta name="description" content="Sherin Shady — web developer and founder of Elevate.egp. Flip through my diary-style portfolio of websites and Shopify stores.">
+  <meta name="theme-color" content="#ff3d9a">
+  <meta property="og:title" content="Sherin's Portfolio">
+  <meta property="og:description" content="Sherin Shady — Web Developer. A scrapbook diary of websites and Shopify stores made through Elevate.egp.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/caveat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-closed">
+  <a class="skip-link" href="#controls">Skip to book controls</a>
+
+  <header class="topbar">
+    <div class="brand" aria-label="Sherin's Portfolio">
+      <span class="brand-mark">S</span><span class="brand-txt">Sherin's Portfolio</span>
+    </div>
+    <nav class="top-actions" aria-label="Book tools">
+      <div class="menu-wrap">
+        <button id="btn-menu" class="pill" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="chapter-menu">
+          <span aria-hidden="true">☰</span> Index
+        </button>
+        <div id="chapter-menu" class="chapter-menu" hidden>
+          <p class="menu-title">Jump to a chapter</p>
+          <ul class="menu-list"></ul>
+        </div>
+      </div>
+      <button id="btn-mute" class="pill" type="button" aria-pressed="false">
+        <svg class="mute-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="mute-off" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9l6 6M22 9l-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span class="mute-txt">Sound on</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="stage" class="stage">
+    <div id="book" class="book closed" aria-label="Sherin's portfolio book" role="region">
+      <div class="book-shadow" aria-hidden="true"></div>
+      <div class="page-edges right" aria-hidden="true"></div>
+      <div class="page-edges left" aria-hidden="true"></div>
+      <div class="leaves"></div>
+      <div class="gutter" aria-hidden="true"></div>
+    </div>
+  </main>
+
+  <nav id="controls" class="controls" aria-label="Page navigation">
+    <button id="btn-skip" type="button" class="skip-intro">Skip intro →</button>
+    <button id="btn-prev" class="nav-btn" type="button" aria-label="Previous page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <p id="page-counter" class="page-counter" aria-live="polite">Cover</p>
+    <button id="btn-next" class="nav-btn" type="button" aria-label="Next page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </nav>
+
+  <noscript><p class="noscript">This diary needs JavaScript to flip its pages. Please enable it ♡</p></noscript>
+
+  <script src="js/content.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/book.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
