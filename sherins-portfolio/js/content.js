@@ -126,7 +126,7 @@ window.PORTFOLIO = {
       lede: "A Shopify store concept for the beauty brand /fehe/.",
       role: "Store design & development",
       tools: ["Shopify"], // ✎ EDIT ME add more
-      url: "https://fehe-ostupeob.myshopify.com/",
+      url: "https://fehe-tsnudyq4.myshopify.com/",
       about: "", // ✎ EDIT ME
       unpublished: true,
     },
